@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-04-17 20:37+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Language en-GB\n"
-"Language: en-GB\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-04-17 20:37+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Language en-GB\nLanguage: en-GB\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "' button instead of '"
 msgstr ""
@@ -57,7 +49,7 @@ msgstr ""
 msgid "Enable plugin"
 msgstr ""
 
-msgid "Error during capture:\\\\\\\\n"
+msgid "Error during capture:\n"
 msgstr ""
 
 msgid "Error loading gallery:"

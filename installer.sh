@@ -1,8 +1,8 @@
 #!/bin/bash
 ## setup command=wget -q --no-check-certificate https://raw.githubusercontent.com/Belfagor2005/AdvancedScreenshot/main/installer.sh -O - | /bin/sh
 
-version='1.2'
-changelog='Set Config - locale add'
+version='1.3'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 
 TMPPATH=/tmp/AdvancedScreenshot-install
 FILEPATH=/tmp/AdvancedScreenshot-main.tar.gz

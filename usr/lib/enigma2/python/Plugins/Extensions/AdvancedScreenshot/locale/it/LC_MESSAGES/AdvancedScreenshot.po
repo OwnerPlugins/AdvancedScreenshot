@@ -69,9 +69,9 @@ msgid "Enable plugin"
 msgstr "Abilita plugin"
 
 #, fuzzy
-msgid "Error during capture:\\\\\\\\n"
-msgstr "Errore durante la cattura:\\\\\\\\\\\\\\\\n"
-"Errore durante la cattura:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\nErrore durante la cattura:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\nErrore durante la cattura:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\nErrore durante la cattura:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\nErrore durante l'acquisizione:\\\\\\\\\\\\\\\\nErrore durante la cattura:\n"
+msgid "Error during capture:\n"
+msgstr "Errore durante la cattura:\n"
+"Errore durante la cattura:\nErrore durante la cattura:\nErrore durante la cattura:\nErrore durante la cattura:\nErrore durante l'acquisizione:\nErrore durante la cattura:\n"
 " \n"
 
 #, fuzzy

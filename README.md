@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/AdvancedScreenshot">
-    <img src="https://img.shields.io/badge/Version-1.2-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-1.3-blue.svg" alt="Version">
   </a>
 
   <a href="https://www.enigma2.net">
