@@ -93,12 +93,6 @@ if [ "$OSTYPE" = "OE" ]; then
     for pkg in ffmpeg gstplayer exteplayer3 enigma2-plugin-systemplugins-serviceapp; do
         install_pkg "$pkg"
     done
-    
-    if [ "$PYTHON" = "PY3" ]; then
-        install_pkg "python3-youtube-dl" || install_pkg "yt-dlp"
-    else
-        install_pkg "python-youtube-dl"
-    fi
 fi
 
 echo "Downloading AdvancedScreenshot..."
